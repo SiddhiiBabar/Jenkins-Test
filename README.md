@@ -1,4 +1,4 @@
-# Jenkins task
+# Jenkins tast 
 ---
 ## MCQs Questions
 ---
@@ -42,7 +42,7 @@
 - To manage plugins
 - To configure webhooks
 
-**Ans: **
+**Ans: B**
 
 ---
 
@@ -53,7 +53,7 @@
 - Kubernetes Plugin
 - Maven Plugin
 
-**Ans: **
+**Ans: B**
 
 ---
 
@@ -64,7 +64,7 @@
 - To secure Jenkins server
 - To restart Jenkins
 
-**Ans: **
+**Ans: B**
 
 ---
 
@@ -75,7 +75,7 @@
 - sh
 - run
 
-**Ans: **
+**Ans: C**
 
 ---
 
@@ -86,7 +86,7 @@
 - Define agents
 - Install plugins
 
-**Ans: **
+**Ans: B**
 
 ---
 
@@ -97,7 +97,7 @@
 - Use stored SSH credentials during execution
 - Restart SSH service
 
-**Ans: **
+**Ans: C**
 
 ---
 
@@ -108,7 +108,7 @@
 - Jenkins restarts automatically
 - All stages are skipped but marked successfu
 
-**Ans: **
+**Ans: B**
 
 ---
 
